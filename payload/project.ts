@@ -56,6 +56,20 @@ const project: IProject.Payload = {
         },
       ],
     },
+    {
+      title: 'Habilis-β (On-Device VLA 모델)',
+      where: 'Tommoro Robotics · 데이터 담당',
+      startedAt: '2025-11',
+      endedAt: '2026-03',
+      descriptions: [
+        { content: '데이터 수집 및 큐레이션 전략 수립', weight: 'BOLD' },
+        { content: '학습 데이터셋 구성', weight: 'BOLD' },
+        {
+          content: 'Habilis-β 논문(arXiv:2602.18813) 저자로 참여',
+          postHref: 'https://arxiv.org/abs/2602.18813',
+        },
+      ],
+    },
   ],
 };
 
