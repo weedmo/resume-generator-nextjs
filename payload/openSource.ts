@@ -4,6 +4,13 @@ const openSource: IOpenSource.Payload = {
   disable: false,
   list: [
     {
+      title: 'Ralphthon Physical',
+      descriptions: [
+        { content: 'Physical AI 해커톤 Track 1 심사위원 · 코치, 패널 토론 참여 (2026.12)' },
+        { content: 'Ralphthon Physical @EO BOLD SEOUL 2026', href: 'https://luma.com/nkyjwep2' },
+      ],
+    },
+    {
       title: 'Hugging Face LeRobot',
       descriptions: [
         {

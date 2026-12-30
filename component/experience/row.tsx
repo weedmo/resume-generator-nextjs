@@ -20,18 +20,45 @@ export default function ExperienceRow({
           <h4>{item.title}</h4>
           <i style={Style.gray}>{item.position}</i>
           {item.descriptions.map((row, i) => (
-            <ul className="pt-3" key={i.toString()}>
-              <h6>{row.projectName}</h6>
-              {row.projectDetail.map((description, descIndex) => (
-                <li dangerouslySetInnerHTML={{ __html: description }} key={descIndex.toString()} />
-              ))}
-            </ul>
+            <div className="exp-project" key={i.toString()}>
+              {row.projectName ? (
+                <div className="exp-head">
+                  <h6>{row.projectName}</h6>
+                  {row.period ? <span className="exp-period">{row.period}</span> : ''}
+                </div>
+              ) : (
+                ''
+              )}
+              {row.summary ? <p className="exp-summary">{row.summary}</p> : ''}
+              {createDetails(row.projectDetail)}
+            </div>
           ))}
 
           {createSkillKeywords(item.skillKeywords)}
         </Col>
       </Row>
     </div>
+  );
+}
+
+function createDetails(details: IExperience.Descriptions['projectDetail']) {
+  return (
+    <ul className="exp-list">
+      {details.map((detail, index) =>
+        typeof detail === 'string' ? (
+          <li dangerouslySetInnerHTML={{ __html: detail }} key={index.toString()} />
+        ) : (
+          <li className="exp-labeled" key={index.toString()}>
+            <span className="exp-label">{detail.label}</span>
+            <div>
+              {detail.texts.map((text, textIndex) => (
+                <div className="exp-text" dangerouslySetInnerHTML={{ __html: text }} key={textIndex.toString()} />
+              ))}
+            </div>
+          </li>
+        ),
+      )}
+    </ul>
   );
 }
 

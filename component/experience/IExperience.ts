@@ -18,8 +18,17 @@ export declare namespace IExperience {
   export interface Descriptions {
     /** ### 프로젝트 이름 */
     projectName: string;
-    /** ### 프로젝트 상세 설명 */
-    projectDetail: string[];
+    /** ### 프로젝트 기간 (제목 오른쪽에 표시) */
+    period?: string;
+    /** ### 프로젝트 한 줄 요약 */
+    summary?: string;
+    /** ### 프로젝트 상세 설명. label 을 주면 왼쪽에 주제로 표시된다. */
+    projectDetail: (string | LabeledDetail)[];
+  }
+
+  export interface LabeledDetail {
+    label: string;
+    texts: string[];
   }
 
   export interface Item {

@@ -1,8 +1,56 @@
 import { IProject } from '../component/project/IProject';
 
 const project: IProject.Payload = {
-  disable: false,
+  // 프로젝트 내용은 experience.ts 의 회사 항목 안으로 옮김
+  disable: true,
   list: [
+    {
+      title: 'Habilis Brain 1.0 pre-train dataset 및 pipeline 구축',
+      where: 'Tommoro Robotics · Data Strategy & Pipeline',
+      startedAt: '2026-11',
+      descriptions: [
+        {
+          content: 'Overview',
+          weight: 'BOLD',
+          descriptions: [
+            { content: 'Cross-embodiment 문제를 풀기 위한 WAM(World Action Model)인 Habilis Brain 1.0의 pre-train dataset과 data pipeline 구축' },
+            { content: 'Open dataset과 자체 수집 데이터를 통합한 수천 시간 규모 dataset 구성', weight: 'BOLD' },
+          ],
+        },
+        {
+          content: 'Data Recipe',
+          weight: 'BOLD',
+          descriptions: [
+            { content: '모델 목적에 맞는 데이터 선정 기준과 구성 비율을 정의하고, 학습팀과 협의해 dataset 구성 확정', weight: 'BOLD' },
+            { content: 'Recipe를 코드 수정 없이 변경하고 같은 구성을 재현할 수 있는 실험 환경 구축' },
+          ],
+        },
+        {
+          content: 'Dataset 표준화',
+          weight: 'BOLD',
+          descriptions: [
+            { content: '서로 다른 로봇과 출처의 데이터를 하나의 LeRobot Dataset 표준으로 통합' },
+            { content: 'Dataset 자체를 수정할 영역과 dataloader에서 처리할 영역을 구분해 팀 간 작업 기준 수립', weight: 'BOLD' },
+          ],
+        },
+        {
+          content: 'Streaming Dataloader',
+          weight: 'BOLD',
+          descriptions: [
+            { content: 'LeRobot v0.7 기반 thin wrapper로 구현해 upstream 호환성을 유지하면서 필요한 기능만 확장', weight: 'BOLD' },
+            { content: '대용량 dataset을 전체 다운로드하지 않고 Hugging Face Hub에서 바로 읽어 학습하는 구조 개발' },
+            { content: '분산 학습과 중단 후 재개를 고려해 설계, 원본 데이터와 대조해 출력 검증' },
+          ],
+        },
+        {
+          content: 'Tech Stack',
+          weight: 'BOLD',
+          descriptions: [
+            { content: 'Python · PyTorch · LeRobot · Hugging Face Hub' },
+          ],
+        },
+      ],
+    },
     {
       title: '베트남 Data Foundry 구축·운영',
       where: 'Tommoro Robotics · 프로젝트 총괄',
@@ -62,10 +110,11 @@ const project: IProject.Payload = {
       startedAt: '2025-11',
       endedAt: '2026-03',
       descriptions: [
-        { content: '데이터 수집 및 큐레이션 전략 수립', weight: 'BOLD' },
-        { content: '학습 데이터셋 구성', weight: 'BOLD' },
+        { content: '데이터 수집 및 curation 전략 수립', weight: 'BOLD' },
+        { content: '데이터 수집·curation·전처리 pipeline 구축', weight: 'BOLD' },
+        { content: '학습 dataset 구성', weight: 'BOLD' },
         {
-          content: 'Habilis-β 논문(arXiv:2602.18813) 저자로 참여',
+          content: 'Habilis-β 논문(arXiv:2602.18813) 기여',
           postHref: 'https://arxiv.org/abs/2602.18813',
         },
       ],

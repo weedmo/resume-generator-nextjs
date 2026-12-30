@@ -32,6 +32,16 @@ const etc: IEtc.Payload = {
       subTitle: '한국데이터산업진흥원',
       startedAt: '2025-03',
     },
+    {
+      title: '제3회 미래형자동차 자율주행 SW 경진대회 동상',
+      subTitle: '팀장 — 장애물 회피·자율 주차 알고리즘 및 차선 검출 데이터 구축',
+      startedAt: '2024-08',
+    },
+    {
+      title: 'KSAE 대학생 자작자동차대회 베스트 팀워크상',
+      subTitle: '한국자동차공학회',
+      startedAt: '2019-08',
+    },
   ],
 };
 

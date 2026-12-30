@@ -1,0 +1,66 @@
+/* EXPERIENCE 안의 프로젝트 블록 */
+.exp-project {
+  margin-top: 1.1rem;
+}
+.exp-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  border-bottom: 1px solid #dee2e6;
+  padding-bottom: 0.2rem;
+  margin-bottom: 0.4rem;
+}
+.exp-head h6 {
+  margin: 0;
+  font-size: 1.1rem;
+  font-weight: 500;
+}
+.exp-period {
+  color: #6c757d;
+  font-size: 0.85rem;
+  white-space: nowrap;
+  margin-left: 1rem;
+}
+.exp-summary {
+  color: #6c757d;
+  margin-bottom: 0.4rem;
+}
+.exp-list {
+  margin-bottom: 0;
+  padding-left: 1.2rem;
+}
+.exp-labeled {
+  display: flex;
+  margin-left: -1.2rem;
+  margin-bottom: 0.25rem;
+}
+.exp-text {
+  position: relative;
+  padding-left: 0.8rem;
+}
+.exp-text::before {
+  content: '·';
+  position: absolute;
+  left: 0.15rem;
+  font-weight: 700;
+}
+.exp-label {
+  flex: 0 0 7.5rem;
+  color: #3c78d8;
+  font-weight: 500;
+}
+@media screen and (max-width: 575px) {
+  .exp-labeled {
+    display: block;
+  }
+}
+@media print {
+  .exp-project {
+    margin-top: 1.15rem;
+  }
+  .exp-head,
+  .exp-summary {
+    break-after: avoid;
+    page-break-after: avoid;
+  }
+}
