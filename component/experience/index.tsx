@@ -59,10 +59,10 @@ function getFormattingExperienceTotalDuration(payload: IExperience.Payload) {
       };
     })
     .map(({ endedAt, startedAt }) => {
-      return endedAt.plus({ month: 1 }).diff(startedAt);
+      return endedAt.startOf('month').plus({ month: 1 }).diff(startedAt.startOf('month'), 'months');
     });
 
-  const totalExperience = durations.reduce((prev, cur) => prev.plus(cur), Duration.fromMillis(0));
+  const totalExperience = durations.reduce((prev, cur) => prev.plus(cur), Duration.fromObject({ months: 0 }));
 
   return totalExperience.toFormat(`총 ${Util.LUXON_DATE_FORMAT.DURATION_KINDNESS}`);
 }

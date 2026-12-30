@@ -9,6 +9,11 @@ const article: IArticle.Payload = {
       descriptions: [{ content: 'Dataset Manager 초기 개발 및 기획 담당' }],
     },
     {
+      content: '[로봇신문] 투모로 로보틱스, AWS 피지컬 AI 프론티어 1기 선정 (2026.08.21)',
+      href: 'https://www.irobotnews.com/news/articleView.html?idxno=48036',
+      descriptions: [{ content: 'Data Foundry 구축·운영 총괄' }],
+    },
+    {
       content: "[로봇신문] 투모로 로보틱스, 산업 현장 특화 로봇 AI 모델 '하빌리스 베타' 공개 (2026.03.04)",
       href: 'https://www.irobotnews.com/news/articleView.html?idxno=45184',
       descriptions: [{ content: '데이터 수집·curation 및 학습 dataset 구성 담당' }],

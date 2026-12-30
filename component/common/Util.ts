@@ -16,14 +16,14 @@ function getFormattingDuration(from: DateTime, to: DateTime = DateTime.local()) 
   const log = debug('Util:getFormattingDuration');
 
   // 햇수 계산을 위해 month 에 1개월 추가
-  const diff = to.plus({ month: 1 }).diff(from);
+  // 월 단위로 비교해야 월말에 한 달이 더 붙지 않음
+  const diff = to.startOf('month').plus({ month: 1 }).diff(from.startOf('month'), 'months');
 
-  log(diff.milliseconds, diff.get('years'));
+  log(diff.months);
 
   // 기간이 1년 미만이면 포맷팅을 변경
   const format =
-    // diff.years 가 0으로 계속 찍혀 밀리세컨드로 1년 비교
-    diff.milliseconds < 31536000000
+    diff.months < 12
       ? LUXON_DATE_FORMAT.DURATION_KINDNESS_ONLY_MONTH
       : LUXON_DATE_FORMAT.DURATION_KINDNESS;
 
