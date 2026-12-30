@@ -108,12 +108,12 @@ const experience: IExperience.Payload = {
       endedAt: '2025-10',
       descriptions: [
         {
-          projectName: 'VLA 학습용 로봇 팔 조작 데이터베이스 구축 — 수십 명 규모 수집 현장',
+          projectName: 'VLA 학습용 로봇 팔 조작 데이터베이스 구축 — 50명 규모 수집 현장 운영',
           projectDetail: [
-            'Episode 관리: 로봇 팔 DB 수집을 위한 Episode 정의 및 상세 설계',
-            'S/W 관리: Ubuntu 기반 로봇 팔 조작 코드 오류 대응 및 유지보수',
-            'H/W 관리: 로봇 팔 고장 시 정비·수리',
-            '작업자 관리: 수집(조작) 작업자 근태 및 업무 범위 관리',
+            'Episode 설계: VLA 학습 데이터 수집을 위한 로봇 팔 조작 Episode 정의 및 상세 설계',
+            'S/W 운영: Ubuntu 기반 로봇 팔 조작 코드 유지보수 및 현장 오류 대응',
+            'H/W 운영: 로봇 팔 고장 대응 및 정비·수리',
+            '작업자 관리: 수집 작업자 업무 범위 및 근태 관리',
           ],
         },
       ],
