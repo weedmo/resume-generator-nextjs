@@ -84,8 +84,13 @@ const experience: IExperience.Payload = {
         {
           projectName: 'Habilis Console Dataset Manager',
           period: '2025.11 ~ 현재',
+          summary:
+            '출시 제품 Habilis Console에서 로봇 데이터의 수집·변환·curation을 담당하는 Dataset Manager를 초기 개발하고, 현재 기획 담당',
           projectDetail: [
-            '출시 제품 Habilis Console의 Dataset Manager 초기 개발 담당, 현재 기획 담당',
+            'ROS 2 기반으로 녹화 → 저장 → 변환 → curation → 재생까지 데이터 관리 기능 전반 개발',
+            'Rosbag을 LeRobot Dataset으로 바꾸는 병렬 변환 pipeline 개발, 카메라 주기·topic 누락을 변환 단계에서 자동 검증',
+            'Episode 삭제·병합·분할 등 curation 기능과 DuckDB 기반 metadata 조회 구조 개발',
+            '개발 중 발견한 LeRobot 비디오 timestamp 오차를 제품에서 보정하고, upstream에 Issue·PR 제출',
           ],
         },
         {

@@ -2,7 +2,7 @@
 @media print {
   @page {
     size: A4;
-    margin: 14mm 12mm;
+    margin: 12mm 12mm;
   }
 
   /* PDF에서 숨길 요소 (Latest Updated, 푸터) */
@@ -21,7 +21,7 @@
     padding-top: 0.5rem !important;
   }
   hr {
-    margin: 0.6rem 0;
+    margin: 0.45rem 0;
   }
   img.img-fluid {
     max-height: 220px !important;

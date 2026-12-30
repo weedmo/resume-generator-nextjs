@@ -56,7 +56,7 @@
 }
 @media print {
   .exp-project {
-    margin-top: 1.15rem;
+    margin-top: 0.85rem;
   }
   .exp-head,
   .exp-summary {
