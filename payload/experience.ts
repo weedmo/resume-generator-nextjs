@@ -49,7 +49,7 @@ const experience: IExperience.Payload = {
             {
               label: 'Pipeline',
               texts: [
-                'Ingest → Curation → Conversion → S3 Upload → Clean 5단계 파이프라인 설계',
+                'Ingest·Curation·Conversion·S3 Upload·Clean 5단계 파이프라인 설계',
                 'Raw 데이터는 MinIO에 적재, 최종 결과물은 LeRobot Dataset으로 변환·업로드',
                 '데이터 상태를 PostgreSQL 단일 정본(single source of truth)으로 관리',
                 '수집 데이터를 클라우드에서 전처리해 Hugging Face에 등록하는 pipeline 구축',
@@ -88,7 +88,7 @@ const experience: IExperience.Payload = {
             '출시 제품 Habilis Console에서 로봇 데이터의 수집·변환·curation을 담당하는 Dataset Manager를 초기 개발하고, 현재 기획 담당',
           projectDetail: [
             'ROS 2 기반 데이터 녹화·저장·변환·curation·재생 기능 개발',
-            'Rosbag → LeRobot Dataset 병렬 변환 및 데이터 누락 자동 검증 pipeline 개발',
+            'Rosbag을 LeRobot Dataset으로 병렬 변환하고 데이터 누락을 자동 검증하는 pipeline 개발',
             'Episode 편집(삭제·병합·분할) 및 DuckDB 기반 metadata 조회 기능 개발',
           ],
         },

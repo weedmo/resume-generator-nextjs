@@ -69,7 +69,7 @@ const project: IProject.Payload = {
           content: '파이프라인',
           weight: 'BOLD',
           descriptions: [
-            { content: 'Ingest → Curation → Conversion → S3 Upload → Clean 5단계 파이프라인 설계' },
+            { content: 'Ingest·Curation·Conversion·S3 Upload·Clean 5단계 파이프라인 설계' },
             { content: 'Raw 데이터는 MinIO에 적재, 최종 결과물은 LeRobot Dataset으로 변환·업로드' },
             { content: '데이터 상태를 PostgreSQL 단일 정본(single source of truth)으로 관리' },
             {
