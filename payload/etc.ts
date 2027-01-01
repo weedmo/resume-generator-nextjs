@@ -18,7 +18,7 @@ const etc: IEtc.Payload = {
     {
       title: 'Doosan Robotics Rokey Boot Camp 3기 수료',
       subTitle: '두산로보틱스 로봇 SW 부트캠프',
-      startedAt: '2025-07', // TODO: 시작 월 확인
+      startedAt: '2025-01',
       endedAt: '2025-07',
     },
     {
